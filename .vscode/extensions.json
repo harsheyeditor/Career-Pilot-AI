@@ -1,0 +1,24 @@
+{
+  "recommendations": [
+    // Python
+    "ms-python.python",
+    "ms-python.pylance",
+    "ms-python.black-formatter",
+    "charliermarsh.ruff",
+    // Frontend
+    "dbaeumer.vscode-eslint",
+    "esbenp.prettier-vscode",
+    "bradlc.vscode-tailwindcss",
+    "dsznajder.es7-react-js-snippets",
+    // Docker
+    "ms-azuretools.vscode-docker",
+    // Git
+    "eamodio.gitlens",
+    "mhutchie.git-graph",
+    // Editor Quality
+    "editorconfig.editorconfig",
+    "streetsidesoftware.code-spell-checker",
+    // Markdown
+    "yzhang.markdown-all-in-one"
+  ]
+}

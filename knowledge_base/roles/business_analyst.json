@@ -1,0 +1,51 @@
+{
+  "role_id": "business_analyst",
+  "title": "Business Analyst",
+  "description": "Bridges the gap between IT and the business using data analytics to assess processes and deliver data-driven recommendations.",
+  "difficulty": "Intermediate",
+  "min_experience_years": 0,
+  "salary_range_lpa": {
+    "min": 4,
+    "max": 16,
+    "median": 8
+  },
+  "required_skills": [
+    "Excel",
+    "SQL",
+    "Communication",
+    "Problem Solving",
+    "Data Visualization"
+  ],
+  "preferred_skills": [
+    "Tableau",
+    "Power BI",
+    "Python",
+    "Agile",
+    "Jira"
+  ],
+  "recommended_projects": [
+    "Sales Process Optimization",
+    "Financial Reporting Dashboard",
+    "Market Analysis"
+  ],
+  "recommended_certifications": [
+    "CBAP (Certified Business Analysis Professional)",
+    "PMI-PBA"
+  ],
+  "career_paths": [
+    "Senior Business Analyst",
+    "Product Manager",
+    "Data Analyst"
+  ],
+  "version": "1.0",
+  "dna_weights": {
+    "programming": 5,
+    "data": 30,
+    "machine_learning": 0,
+    "deep_learning": 0,
+    "cloud": 0,
+    "devops": 0,
+    "projects": 15,
+    "experience": 50
+  }
+}

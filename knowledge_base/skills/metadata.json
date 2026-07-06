@@ -1,0 +1,80 @@
+{
+  "Python": {
+    "hours_to_learn": 40,
+    "difficulty": "Beginner",
+    "prerequisites": [],
+    "category": "PROGRAMMING"
+  },
+  "SQL": {
+    "hours_to_learn": 30,
+    "difficulty": "Beginner",
+    "prerequisites": [],
+    "category": "DATA"
+  },
+  "Statistics": {
+    "hours_to_learn": 50,
+    "difficulty": "Intermediate",
+    "prerequisites": [],
+    "category": "DATA"
+  },
+  "Pandas": {
+    "hours_to_learn": 20,
+    "difficulty": "Beginner",
+    "prerequisites": ["Python"],
+    "category": "DATA"
+  },
+  "NumPy": {
+    "hours_to_learn": 15,
+    "difficulty": "Beginner",
+    "prerequisites": ["Python"],
+    "category": "DATA"
+  },
+  "Machine Learning": {
+    "hours_to_learn": 80,
+    "difficulty": "Advanced",
+    "prerequisites": ["Python", "Statistics", "Pandas", "NumPy"],
+    "category": "MACHINE_LEARNING"
+  },
+  "scikit-learn": {
+    "hours_to_learn": 25,
+    "difficulty": "Intermediate",
+    "prerequisites": ["Python", "Machine Learning"],
+    "category": "MACHINE_LEARNING"
+  },
+  "TensorFlow": {
+    "hours_to_learn": 60,
+    "difficulty": "Advanced",
+    "prerequisites": ["Python", "Machine Learning"],
+    "category": "MACHINE_LEARNING"
+  },
+  "Data Visualization": {
+    "hours_to_learn": 20,
+    "difficulty": "Beginner",
+    "prerequisites": ["Python"],
+    "category": "VISUALIZATION"
+  },
+  "Git": {
+    "hours_to_learn": 10,
+    "difficulty": "Beginner",
+    "prerequisites": [],
+    "category": "DEVOPS"
+  },
+  "Docker": {
+    "hours_to_learn": 25,
+    "difficulty": "Intermediate",
+    "prerequisites": ["Git"],
+    "category": "DEVOPS"
+  },
+  "AWS": {
+    "hours_to_learn": 50,
+    "difficulty": "Intermediate",
+    "prerequisites": [],
+    "category": "CLOUD"
+  },
+  "Power BI": {
+    "hours_to_learn": 30,
+    "difficulty": "Beginner",
+    "prerequisites": ["SQL"],
+    "category": "DATA"
+  }
+}

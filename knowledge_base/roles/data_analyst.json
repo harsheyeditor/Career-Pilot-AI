@@ -1,0 +1,51 @@
+{
+  "role_id": "data_analyst",
+  "title": "Data Analyst",
+  "description": "Analyzes business data to drive informed decisions using SQL, Excel, and visualization tools.",
+  "difficulty": "Intermediate",
+  "min_experience_years": 0,
+  "salary_range_lpa": {
+    "min": 4,
+    "max": 15,
+    "median": 7
+  },
+  "required_skills": [
+    "SQL",
+    "Excel",
+    "Python",
+    "Data Visualization",
+    "Statistics"
+  ],
+  "preferred_skills": [
+    "Power BI",
+    "Tableau",
+    "Pandas",
+    "Google Analytics"
+  ],
+  "recommended_projects": [
+    "Sales Dashboard",
+    "Marketing Analytics",
+    "Customer Segmentation"
+  ],
+  "recommended_certifications": [
+    "Google Data Analytics",
+    "Microsoft Power BI",
+    "Tableau Desktop Specialist"
+  ],
+  "career_paths": [
+    "Senior Data Analyst",
+    "Data Scientist",
+    "Business Intelligence Engineer"
+  ],
+  "version": "1.0",
+  "dna_weights": {
+    "programming": 20,
+    "data": 40,
+    "machine_learning": 5,
+    "deep_learning": 0,
+    "cloud": 5,
+    "devops": 0,
+    "projects": 15,
+    "experience": 15
+  }
+}

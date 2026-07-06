@@ -1,0 +1,10 @@
+{
+  "title": "Machine Learning Engineer",
+  "dna_weights": {
+    "machine_learning": 30,
+    "programming": 20,
+    "projects": 20,
+    "cloud": 15,
+    "data": 15
+  }
+}

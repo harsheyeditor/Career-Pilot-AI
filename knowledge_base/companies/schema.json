@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Companies Knowledge Base",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "properties": {
+      "company_id": { "type": "string" },
+      "name": { "type": "string" },
+      "tier": { "type": "integer" },
+      "hiring_focus_skills": { "type": "array", "items": { "type": "string" } },
+      "average_salary_multiplier": { "type": "number" }
+    }
+  }
+}

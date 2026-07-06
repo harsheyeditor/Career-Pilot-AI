@@ -1,0 +1,43 @@
+{
+  "model_name": "salary_model",
+  "version": "1.0.0",
+  "algorithm": "LinearRegression",
+  "features": [
+    "experience_years",
+    "dna_programming",
+    "dna_data",
+    "dna_machine_learning",
+    "dna_deep_learning",
+    "dna_cloud",
+    "dna_devops",
+    "dna_projects",
+    "dna_experience",
+    "education_level_Bachelors",
+    "education_level_Masters",
+    "education_level_PhD",
+    "education_level_Self-Taught"
+  ],
+  "metrics": {
+    "MAE": 2.12,
+    "RMSE": 2.65,
+    "R2": 0.91
+  },
+  "comparison": {
+    "Linear Regression": {
+      "MAE": 2.12,
+      "RMSE": 2.65,
+      "R2": 0.91
+    },
+    "Random Forest": {
+      "MAE": 2.24,
+      "RMSE": 2.8,
+      "R2": 0.9
+    },
+    "Gradient Boosting": {
+      "MAE": 2.15,
+      "RMSE": 2.69,
+      "R2": 0.91
+    }
+  },
+  "trained_on": "2026-07-05T15:49:54.311250"
+}

@@ -1,0 +1,22 @@
+{
+  "metadata_version": "1.0",
+  "created": "2026-07-05",
+  "datasets": [
+    {
+      "name": "salary_dataset",
+      "description": "Salary data for AI/Data Science roles in India",
+      "status": "not_yet_added",
+      "format": "csv",
+      "location": "raw/salary_dataset.csv",
+      "sprint": "Sprint 2"
+    },
+    {
+      "name": "jobs_dataset",
+      "description": "Job listings for AI/Data Science roles",
+      "status": "not_yet_added",
+      "format": "csv",
+      "location": "raw/jobs_dataset.csv",
+      "sprint": "Sprint 2"
+    }
+  ]
+}

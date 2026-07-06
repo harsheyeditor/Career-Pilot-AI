@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Learning Path Knowledge Base",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "properties": {
+      "path_id": { "type": "string" },
+      "target_role": { "type": "string" },
+      "modules": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "name": { "type": "string" },
+            "estimated_hours": { "type": "integer" },
+            "prerequisites": { "type": "array", "items": { "type": "string" } }
+          }
+        }
+      }
+    }
+  }
+}

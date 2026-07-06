@@ -1,0 +1,39 @@
+{
+  "model_name": "job_match_model",
+  "version": "1.0.0",
+  "algorithm": "RandomForestClassifier",
+  "features": [
+    "experience_years",
+    "dna_programming",
+    "dna_data",
+    "dna_machine_learning",
+    "dna_deep_learning",
+    "dna_cloud",
+    "dna_devops",
+    "dna_projects",
+    "dna_experience",
+    "education_level_Bachelors",
+    "education_level_Masters",
+    "education_level_PhD",
+    "education_level_Self-Taught"
+  ],
+  "metrics": {
+    "Accuracy": 0.93,
+    "F1": 0.93
+  },
+  "comparison": {
+    "Logistic Regression": {
+      "Accuracy": 0.92,
+      "F1": 0.92
+    },
+    "Random Forest": {
+      "Accuracy": 0.93,
+      "F1": 0.93
+    },
+    "Support Vector Classifier": {
+      "Accuracy": 0.92,
+      "F1": 0.92
+    }
+  },
+  "trained_on": "2026-07-05T15:49:55.245176"
+}

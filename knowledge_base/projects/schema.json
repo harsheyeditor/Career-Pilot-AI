@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Projects Knowledge Base",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "properties": {
+      "project_id": { "type": "string" },
+      "title": { "type": "string" },
+      "difficulty": { "type": "string", "enum": ["Beginner", "Intermediate", "Advanced"] },
+      "skills_exercised": { "type": "array", "items": { "type": "string" } },
+      "portfolio_value_score": { "type": "number", "minimum": 0, "maximum": 10 }
+    }
+  }
+}

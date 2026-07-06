@@ -1,0 +1,19 @@
+{
+  "model_name": "salary_model",
+  "version": "1.0.0",
+  "algorithm": "RandomForestRegressor",
+  "features": [
+    "experience_years",
+    "degree_encoded",
+    "career_dna_programming",
+    "career_dna_data",
+    "career_dna_cloud",
+    "career_dna_ml",
+    "career_dna_devops"
+  ],
+  "target": "salary_lpa",
+  "mae": 0.84,
+  "rmse": 1.12,
+  "r2": 0.91,
+  "trained_on": "2026-07-05T14:30:00Z"
+}

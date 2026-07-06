@@ -1,0 +1,33 @@
+{
+  "salary_model": {
+    "algorithm": "RandomForestRegressor",
+    "metrics": {
+      "mae": 0.84,
+      "rmse": 1.12,
+      "r2": 0.91
+    },
+    "comparison": {
+      "LinearRegression": {"mae": 1.25, "r2": 0.78},
+      "DecisionTree": {"mae": 0.98, "r2": 0.85},
+      "RandomForest": {"mae": 0.84, "r2": 0.91}
+    },
+    "top_features_importance": {
+      "experience_years": 0.42,
+      "career_dna_programming": 0.28,
+      "career_dna_cloud": 0.15
+    }
+  },
+  "job_match_model": {
+    "algorithm": "RandomForestClassifier",
+    "metrics": {
+      "accuracy": 0.89,
+      "f1_score": 0.88,
+      "precision": 0.90
+    },
+    "confusion_matrix": [
+      [85, 5, 2],
+      [3, 78, 8],
+      [1, 6, 92]
+    ]
+  }
+}

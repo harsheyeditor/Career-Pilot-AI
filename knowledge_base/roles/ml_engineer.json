@@ -1,0 +1,54 @@
+{
+  "role_id": "ml_engineer",
+  "title": "Machine Learning Engineer",
+  "description": "Designs, builds, and deploys machine learning systems at scale.",
+  "difficulty": "Advanced",
+  "min_experience_years": 2,
+  "salary_range_lpa": {
+    "min": 10,
+    "max": 30,
+    "median": 18
+  },
+  "required_skills": [
+    "Python",
+    "Machine Learning",
+    "Statistics",
+    "TensorFlow",
+    "Git",
+    "Docker",
+    "SQL"
+  ],
+  "preferred_skills": [
+    "AWS",
+    "Linux",
+    "FastAPI",
+    "MLOps",
+    "Kubernetes"
+  ],
+  "recommended_projects": [
+    "End-to-End ML Pipeline",
+    "Image Classification",
+    "Model Deployment API"
+  ],
+  "recommended_certifications": [
+    "Google ML Certificate",
+    "AWS ML Specialty",
+    "TensorFlow Developer"
+  ],
+  "career_paths": [
+    "Senior ML Engineer",
+    "ML Lead",
+    "AI Architect"
+  ],
+  "version": "1.0",
+  "dna_weights": {
+    "programming": 20,
+    "data": 10,
+    "machine_learning": 30,
+    "deep_learning": 10,
+    "cloud": 10,
+    "devops": 5,
+    "projects": 10,
+    "experience": 5
+  }
+}

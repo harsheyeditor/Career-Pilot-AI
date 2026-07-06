@@ -1,0 +1,55 @@
+{
+  "role_id": "data_scientist",
+  "title": "Data Scientist",
+  "description": "Extracts insights from complex data using statistical analysis and machine learning.",
+  "difficulty": "Advanced",
+  "min_experience_years": 1,
+  "salary_range_lpa": {
+    "min": 8,
+    "max": 25,
+    "median": 14
+  },
+  "required_skills": [
+    "Python",
+    "Statistics",
+    "Machine Learning",
+    "SQL",
+    "Data Visualization",
+    "Pandas",
+    "NumPy"
+  ],
+  "preferred_skills": [
+    "TensorFlow",
+    "Power BI",
+    "Tableau",
+    "Spark",
+    "R"
+  ],
+  "recommended_projects": [
+    "Customer Churn Prediction",
+    "Recommendation System",
+    "Sales Forecasting",
+    "NLP Sentiment Analysis"
+  ],
+  "recommended_certifications": [
+    "Google Data Analytics",
+    "IBM Data Science",
+    "Coursera ML Specialization"
+  ],
+  "career_paths": [
+    "Senior Data Scientist",
+    "Lead Data Scientist",
+    "ML Engineer"
+  ],
+  "version": "1.0",
+  "dna_weights": {
+    "programming": 15,
+    "data": 30,
+    "machine_learning": 20,
+    "deep_learning": 5,
+    "cloud": 5,
+    "devops": 0,
+    "projects": 15,
+    "experience": 10
+  }
+}

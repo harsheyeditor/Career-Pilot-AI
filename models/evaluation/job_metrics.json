@@ -1,0 +1,14 @@
+{
+  "Logistic Regression": {
+    "Accuracy": 0.92,
+    "F1": 0.92
+  },
+  "Random Forest": {
+    "Accuracy": 0.93,
+    "F1": 0.93
+  },
+  "Support Vector Classifier": {
+    "Accuracy": 0.92,
+    "F1": 0.92
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "title": "Python Developer",
+  "dna_weights": {
+    "programming": 40,
+    "projects": 20,
+    "databases": 15,
+    "cloud": 10,
+    "devops": 15
+  }
+}

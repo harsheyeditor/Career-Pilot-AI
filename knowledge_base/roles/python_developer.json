@@ -1,0 +1,51 @@
+{
+  "role_id": "python_developer",
+  "title": "Python Developer",
+  "description": "Develops backend applications, APIs, and data processing scripts using Python.",
+  "difficulty": "Intermediate",
+  "min_experience_years": 0,
+  "salary_range_lpa": {
+    "min": 5,
+    "max": 20,
+    "median": 10
+  },
+  "required_skills": [
+    "Python",
+    "SQL",
+    "Git",
+    "Linux",
+    "REST APIs"
+  ],
+  "preferred_skills": [
+    "FastAPI",
+    "Django",
+    "Docker",
+    "AWS",
+    "PostgreSQL"
+  ],
+  "recommended_projects": [
+    "E-commerce API",
+    "Web Scraper",
+    "Task Management System"
+  ],
+  "recommended_certifications": [
+    "PCEP - Certified Entry-Level Python Programmer",
+    "AWS Certified Developer"
+  ],
+  "career_paths": [
+    "Senior Python Developer",
+    "Backend Lead",
+    "Software Architect"
+  ],
+  "version": "1.0",
+  "dna_weights": {
+    "programming": 40,
+    "data": 5,
+    "machine_learning": 0,
+    "deep_learning": 0,
+    "cloud": 10,
+    "devops": 5,
+    "projects": 20,
+    "experience": 20
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "role_id": "ai_engineer",
+  "title": "AI Engineer",
+  "description": "Develops intelligent systems, agents, and integrates LLMs into applications.",
+  "difficulty": "Advanced",
+  "min_experience_years": 1,
+  "salary_range_lpa": {
+    "min": 12,
+    "max": 35,
+    "median": 20
+  },
+  "required_skills": [
+    "Python",
+    "Machine Learning",
+    "Transformers",
+    "NLP",
+    "Docker",
+    "Git"
+  ],
+  "preferred_skills": [
+    "AWS",
+    "GCP",
+    "FastAPI",
+    "Vector Databases",
+    "LangChain"
+  ],
+  "recommended_projects": [
+    "LLM RAG Application",
+    "Agentic Workflow System",
+    "AI Chatbot"
+  ],
+  "recommended_certifications": [
+    "Google Cloud Professional ML Engineer",
+    "DeepLearning.AI Generative AI"
+  ],
+  "career_paths": [
+    "Senior AI Engineer",
+    "AI Architect",
+    "Head of AI"
+  ],
+  "version": "1.0",
+  "dna_weights": {
+    "programming": 15,
+    "data": 5,
+    "machine_learning": 20,
+    "deep_learning": 30,
+    "cloud": 10,
+    "devops": 5,
+    "projects": 10,
+    "experience": 5
+  }
+}

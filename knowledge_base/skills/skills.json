@@ -1,0 +1,40 @@
+{
+  "categories": [
+    {
+      "name": "PROGRAMMING",
+      "skills": ["Python", "Java", "C++", "JavaScript", "Go", "Rust", "Kotlin", "Swift"]
+    },
+    {
+      "name": "DATA",
+      "skills": ["SQL", "Pandas", "NumPy", "Excel", "Power BI", "Tableau"]
+    },
+    {
+      "name": "MACHINE_LEARNING",
+      "skills": ["scikit-learn", "XGBoost", "TensorFlow", "PyTorch", "Keras"]
+    },
+    {
+      "name": "DEEP_LEARNING",
+      "skills": ["CNNs", "RNNs", "Transformers", "NLP", "Computer Vision"]
+    },
+    {
+      "name": "DATABASES",
+      "skills": ["MySQL", "PostgreSQL", "MongoDB", "Redis", "Elasticsearch"]
+    },
+    {
+      "name": "CLOUD",
+      "skills": ["AWS", "GCP", "Azure", "Docker", "Kubernetes"]
+    },
+    {
+      "name": "DEVOPS",
+      "skills": ["Git", "Linux", "CI/CD", "Terraform", "Ansible"]
+    },
+    {
+      "name": "VISUALIZATION",
+      "skills": ["Matplotlib", "Seaborn", "Plotly", "D3.js"]
+    },
+    {
+      "name": "SOFT_SKILLS",
+      "skills": ["Communication", "Leadership", "Problem Solving", "Teamwork"]
+    }
+  ]
+}

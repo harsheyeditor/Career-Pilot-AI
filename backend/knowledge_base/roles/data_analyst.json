@@ -1,0 +1,10 @@
+{
+  "title": "Data Analyst",
+  "dna_weights": {
+    "data": 40,
+    "programming": 20,
+    "visualization": 20,
+    "databases": 10,
+    "projects": 10
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "dataset_name": "synthetic_profiles_v1",
+  "version": "1.0.0",
+  "source": "Generated via scripts/generate_synthetic_data.py",
+  "license": "Internal",
+  "target_column": "salary_lpa",
+  "task": "Regression",
+  "features": [
+    "experience_years",
+    "education_level",
+    "dna_programming",
+    "dna_data",
+    "dna_machine_learning",
+    "dna_deep_learning",
+    "dna_cloud",
+    "dna_devops",
+    "dna_projects",
+    "dna_experience"
+  ],
+  "row_count": 5000,
+  "description": "Synthetic dataset representing tech professionals with their Career DNA scores, experience, education, and current salary in LPA (Lakhs Per Annum)."
+}
